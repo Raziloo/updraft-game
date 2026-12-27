@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Map files belong to their makers: keep them on your own computer
+web/maps/
+*.bsp
+*.wad
